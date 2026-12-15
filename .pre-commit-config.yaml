@@ -31,7 +31,7 @@ repos:
     -   id: shell-lint
         exclude: template|\.template$
 -   repo: https://github.com/igorshubovych/markdownlint-cli
-    rev: cbcdc463be5464e25e3e955a511599a67b9b987f # v0.50.0
+    rev: bf6d1792b8bc7f6cc93f10cc27735a4cb0c38e47 # v0.50.1
     hooks:
     -   id: markdownlint
 -   repo: https://github.com/jameswoolfenden/pre-commit
@@ -58,7 +58,7 @@ repos:
         # Requires `pre-commit install --hook-type pre-push` once per clone.
         stages: [pre-push]
 -   repo: https://github.com/jameswoolfenden/pike
-    rev: 716798c1e676a533c66d080573957b0d63610ca6 # v1.0.15
+    rev: 9da236781652e11ad27fa0edb5fe182f422ecc7c # v1.0.18
     hooks:
     -   id: pike-docs-go
         args: ["readme","-d", ".", "-i"]
@@ -67,7 +67,7 @@ repos:
     hooks:
       - id: actionlint
 -   repo: https://github.com/jameswoolfenden/ghat
-    rev: 995b7f2c3aef001969b7d8d84ebc82df8f9f5a87 # v0.1.53
+    rev: 36915dbd741d332a85336475e9e8f982e3bd1871 # v0.1.65
     hooks:
     -   id: ghat-go
     -   id: ghat-go-sift
